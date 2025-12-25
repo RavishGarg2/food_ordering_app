@@ -9,6 +9,8 @@
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-foodOrderingApp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-foodOrderingApp.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		3E8180442ED2D8B2000FEA9C /* SoundNativeModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E8180432ED2D8B2000FEA9C /* SoundNativeModule.swift */; };
+		3E8180472ED2D8D9000FEA9C /* SoundNativeModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 3E8180462ED2D8D9000FEA9C /* SoundNativeModule.m */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		CB243599F34B02917C4C1C57 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
@@ -20,6 +22,9 @@
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = foodOrderingApp/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = foodOrderingApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-foodOrderingApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-foodOrderingApp.debug.xcconfig"; path = "Target Support Files/Pods-foodOrderingApp/Pods-foodOrderingApp.debug.xcconfig"; sourceTree = "<group>"; };
+		3E8180432ED2D8B2000FEA9C /* SoundNativeModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundNativeModule.swift; sourceTree = "<group>"; };
+		3E8180452ED2D8D9000FEA9C /* foodOrderingApp-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "foodOrderingApp-Bridging-Header.h"; sourceTree = "<group>"; };
+		3E8180462ED2D8D9000FEA9C /* SoundNativeModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = SoundNativeModule.m; path = foodOrderingApp/SoundNativeModule.m; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-foodOrderingApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-foodOrderingApp.release.xcconfig"; path = "Target Support Files/Pods-foodOrderingApp/Pods-foodOrderingApp.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-foodOrderingApp.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-foodOrderingApp.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = foodOrderingApp/AppDelegate.swift; sourceTree = "<group>"; };
@@ -47,6 +52,9 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				3E8180432ED2D8B2000FEA9C /* SoundNativeModule.swift */,
+				3E8180462ED2D8D9000FEA9C /* SoundNativeModule.m */,
+				3E8180452ED2D8D9000FEA9C /* foodOrderingApp-Bridging-Header.h */,
 			);
 			name = foodOrderingApp;
 			sourceTree = "<group>";
@@ -131,7 +139,7 @@
 				LastUpgradeCheck = 1210;
 				TargetAttributes = {
 					13B07F861A680F5B00A75B9A = {
-						LastSwiftMigration = 1120;
+						LastSwiftMigration = 2610;
 					};
 				};
 			};
@@ -246,6 +254,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3E8180442ED2D8B2000FEA9C /* SoundNativeModule.swift in Sources */,
+				3E8180472ED2D8D9000FEA9C /* SoundNativeModule.m in Sources */,
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -262,6 +272,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = foodOrderingApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Food Ordering App";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -275,6 +287,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = foodOrderingApp;
+				SWIFT_OBJC_BRIDGING_HEADER = "foodOrderingApp-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -289,6 +302,8 @@
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				INFOPLIST_FILE = foodOrderingApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Food Ordering App";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -302,6 +317,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = foodOrderingApp;
+				SWIFT_OBJC_BRIDGING_HEADER = "foodOrderingApp-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
 			};

@@ -1,0 +1,27 @@
+name: Cart Flow
+platform: react-native
+
+steps:
+  - name: Wait for Home page
+    action: wait
+    selector: "testID=product_1_add_button"
+
+  - name: Add 4th visible product
+    action: tap
+    selector: "testID=product_4_add_button"
+
+  - name: Open Cart page
+    action: tap
+    selector: "testID=cart_icon"
+
+  - name: Wait for cart items
+    action: wait
+    selector: "testID=cart_item_delete_4"
+
+  - name: Delete 4th product
+    action: tap
+    selector: "testID=cart_item_delete_4"
+
+  - name: Go back to Home
+    action: tap
+    selector: "testID=home_back_button"

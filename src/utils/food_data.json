@@ -1,0 +1,222 @@
+[
+  {
+    "id": "33647181",
+    "itemName": { "en": "Margherita", "ar": "مارغريتا" },
+    "description": {
+      "en": "Delicious Margherita pizza with unique ingredients.",
+      "ar": "بيتزا مارغريتا لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "veg",
+    "sp": 200,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647182",
+    "itemName": { "en": "Farmhouse", "ar": "فارم هاوس" },
+    "description": {
+      "en": "Delicious Farmhouse pizza with unique ingredients.",
+      "ar": "بيتزا فارم هاوس لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "nonveg",
+    "sp": 201,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647183",
+    "itemName": { "en": "Pepperoni", "ar": "بيبروني" },
+    "description": {
+      "en": "Delicious Pepperoni pizza with unique ingredients.",
+      "ar": "بيتزا بيبروني لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "veg",
+    "sp": 202,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647184",
+    "itemName": { "en": "BBQ Chicken", "ar": "دجاج باربكيو" },
+    "description": {
+      "en": "Delicious BBQ Chicken pizza with unique ingredients.",
+      "ar": "بيتزا دجاج باربكيو لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "nonveg",
+    "sp": 203,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647185",
+    "itemName": { "en": "Paneer Tikka", "ar": "بانير تيكا" },
+    "description": {
+      "en": "Delicious Paneer Tikka pizza with unique ingredients.",
+      "ar": "بيتزا بانير تيكا لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "veg",
+    "sp": 204,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647186",
+    "itemName": { "en": "Mexican Green Wave", "ar": "مكسيكان جرين ويف" },
+    "description": {
+      "en": "Delicious Mexican Green Wave pizza with unique ingredients.",
+      "ar": "بيتزا مكسيكية خضراء لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "nonveg",
+    "sp": 205,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647187",
+    "itemName": { "en": "Deluxe Veggie", "ar": "ديلوكس خضار" },
+    "description": {
+      "en": "Delicious Deluxe Veggie pizza with unique ingredients.",
+      "ar": "بيتزا خضار ديلوكس لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "veg",
+    "sp": 206,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647188",
+    "itemName": { "en": "Chicken Dominator", "ar": "دجاج دوميناتور" },
+    "description": {
+      "en": "Delicious Chicken Dominator pizza with unique ingredients.",
+      "ar": "بيتزا دجاج دوميناتور لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "nonveg",
+    "sp": 207,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647189",
+    "itemName": { "en": "Veg Extravaganza", "ar": "خضار إكسترافاجانزا" },
+    "description": {
+      "en": "Delicious Veg Extravaganza pizza with unique ingredients.",
+      "ar": "بيتزا خضار إكسترافاجانزا لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "veg",
+    "sp": 208,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647190",
+    "itemName": { "en": "Cheese Burst", "ar": "تشيز برست" },
+    "description": {
+      "en": "Delicious Cheese Burst pizza with unique ingredients.",
+      "ar": "بيتزا تشيز برست لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "nonveg",
+    "sp": 209,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647191",
+    "itemName": { "en": "Classic Veg", "ar": "كلاسيك خضار" },
+    "description": {
+      "en": "Delicious Classic Veg pizza with unique ingredients.",
+      "ar": "بيتزا خضار كلاسيك لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "veg",
+    "sp": 210,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647192",
+    "itemName": { "en": "Double Cheese Margherita", "ar": "مارغريتا جبن مزدوج" },
+    "description": {
+      "en": "Delicious Double Cheese Margherita pizza with unique ingredients.",
+      "ar": "بيتزا مارغريتا بجبن مزدوج لذيذة."
+    },
+    "vegNonvegBoth": "nonveg",
+    "sp": 211,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647193",
+    "itemName": { "en": "Spicy Veg", "ar": "خضار حارة" },
+    "description": {
+      "en": "Delicious Spicy Veg pizza with unique ingredients.",
+      "ar": "بيتزا خضار حارة لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "veg",
+    "sp": 212,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647194",
+    "itemName": { "en": "Peri Peri Chicken", "ar": "دجاج بيري بيري" },
+    "description": {
+      "en": "Delicious Peri Peri Chicken pizza with unique ingredients.",
+      "ar": "بيتزا دجاج بيري بيري لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "nonveg",
+    "sp": 213,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647195",
+    "itemName": { "en": "Corn & Cheese", "ar": "ذرة وجبن" },
+    "description": {
+      "en": "Delicious Corn & Cheese pizza with unique ingredients.",
+      "ar": "بيتزا ذرة وجبن لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "veg",
+    "sp": 214,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647196",
+    "itemName": { "en": "Italian Supreme", "ar": "إيطالي سوبريم" },
+    "description": {
+      "en": "Delicious Italian Supreme pizza with unique ingredients.",
+      "ar": "بيتزا إيطالية سوبريم لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "nonveg",
+    "sp": 215,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647197",
+    "itemName": { "en": "Mushroom Magic", "ar": "سحر الفطر" },
+    "description": {
+      "en": "Delicious Mushroom Magic pizza with unique ingredients.",
+      "ar": "بيتزا فطر لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "veg",
+    "sp": 216,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647198",
+    "itemName": { "en": "Schezwan Chicken", "ar": "دجاج شيزوان" },
+    "description": {
+      "en": "Delicious Schezwan Chicken pizza with unique ingredients.",
+      "ar": "بيتزا دجاج شيزوان لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "nonveg",
+    "sp": 217,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647199",
+    "itemName": { "en": "Tandoori Paneer", "ar": "بانير تندوري" },
+    "description": {
+      "en": "Delicious Tandoori Paneer pizza with unique ingredients.",
+      "ar": "بيتزا بانير تندوري لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "veg",
+    "sp": 218,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": "33647200",
+    "itemName": { "en": "Fiery Jalapeno", "ar": "هالبينو حار" },
+    "description": {
+      "en": "Delicious Fiery Jalapeno pizza with unique ingredients.",
+      "ar": "بيتزا هالبينو حارة لذيذة بمكونات مميزة."
+    },
+    "vegNonvegBoth": "nonveg",
+    "sp": 219,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  }
+]
