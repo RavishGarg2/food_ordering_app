@@ -1,27 +1,34 @@
-name: Cart Flow
-platform: react-native
+appId: com.foodorderingapp
 
-steps:
-  - name: Wait for Home page
-    action: wait
-    selector: "testID=product_1_add_button"
+---
+# Complete E2E test for the requirement
 
-  - name: Add 4th visible product
-    action: tap
-    selector: "testID=product_4_add_button"
+- launchApp
+- assertVisible: "Home"
 
-  - name: Open Cart page
-    action: tap
-    selector: "testID=cart_icon"
+# Scroll to make sure 4th product is visible
+- scrollUntilVisible:
+    element: "product_4_add_button"
+    direction: DOWN
+    timeout: 10000
 
-  - name: Wait for cart items
-    action: wait
-    selector: "testID=cart_item_delete_4"
+# Add 4th product
+- tapOn: "product_4_add_button"
+- waitForAnimationToEnd
+- assertVisible: "Added"
 
-  - name: Delete 4th product
-    action: tap
-    selector: "testID=cart_item_delete_4"
+# Go to cart
+- tapOn: "cart_icon"
+- waitForAnimationToEnd
+- assertVisible: "Cart"
 
-  - name: Go back to Home
-    action: tap
-    selector: "testID=home_back_button"
+# Remove item
+- tapOn: "REMOVE"
+- waitForAnimationToEnd
+- assertVisible: "Your cart is empty!"
+
+# Go back to home
+- tapOn:
+    id: "home_back_button"
+- waitForAnimationToEnd
+- assertVisible: "Home"

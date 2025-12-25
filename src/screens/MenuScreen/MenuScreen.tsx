@@ -49,7 +49,7 @@ const MenuScreen = () => {
   const renderItem = useCallback(
     ({ index }: { index: number }) => {
       const item = menuData[index % menuData.length];
-      return <MenuItemCard item={item} />;
+      return <MenuItemCard item={item} index={index}/>;
     },
     []
   );
@@ -57,7 +57,7 @@ const MenuScreen = () => {
   return (
     <SafeAreaView edges={['top']} style={{ flex: 1 }}>
       <View style={styles.titleContainer}>
-        <Text style={styles.title}>Home</Text>
+        <Text testID="home_title" style={styles.title}>Home</Text>
         <View style={styles.rightIconsContainer}>
           {/* Settings Icon */}
           <TouchableOpacity
@@ -87,7 +87,7 @@ const MenuScreen = () => {
             />
 
             {totalQuantity > 0 && (
-              <View style={styles.cartBadge}>
+              <View testID="cart_badge" style={styles.cartBadge}>
                 <Text style={styles.cartBadgeText}>{totalQuantity}</Text>
               </View>
             )}

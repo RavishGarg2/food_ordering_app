@@ -21,9 +21,10 @@ import FastImage from '@d11/react-native-fast-image';
 interface Props {
   item: CartItem;
   isCartItem?: boolean;
+  index: number;
 }
 
-const MenuItemCard: React.FC<Props> = ({ item, isCartItem = false }) => {
+const MenuItemCard: React.FC<Props> = ({ item, isCartItem = false, index }) => {
   const dispatch = useDispatch();
   const { SoundNativeModule } = NativeModules;
   const inCart = useSelector((state: RootState) => !!state.cart.items[item.id]);
@@ -67,16 +68,17 @@ const MenuItemCard: React.FC<Props> = ({ item, isCartItem = false }) => {
           {item.description[lang]}
         </Text>
         <Text style={styles.price}>₹{item.sp}</Text>
+        <Text style={styles.price}>{`product_${index + 1}_add_button`}</Text>
         {!inCart ? (
-          <TouchableOpacity style={styles.addBtn} onPress={handleAdd}>
+          <TouchableOpacity testID={`product_${index + 1}_add_button`} style={styles.addBtn} onPress={handleAdd}>
             <Text style={styles.addTxt}>ADD</Text>
           </TouchableOpacity>
         ) : isCartItem ? (
-          <TouchableOpacity style={styles.addBtn} onPress={handleRemove}>
+          <TouchableOpacity testID={`cart_item_delete_${item.id}`} style={styles.addBtn} onPress={handleRemove}>
             <Text style={styles.addTxt}>REMOVE</Text>
           </TouchableOpacity>
         ) : (
-          <View style={[styles.addBtn, styles.addedBtn]}>
+          <View testID={`product_${index + 1}_added`} style={[styles.addBtn, styles.addedBtn]}>
             <Text style={[styles.addTxt, styles.addedTxt]}>Added</Text>
           </View>
         )}

@@ -30,39 +30,38 @@ const CartScreen = () => {
     Object.values(state.cart.items),
   );
 
-  const total = useMemo(
-    () => items.reduce((sum, i) => sum + i.sp * i.quantity, 0),
-    [items],
-  );
+  const total = useMemo(() => items.reduce((sum, i) => sum + i.sp, 0), [items]);
 
   const renderItem = useCallback(
-    ({ item }: { item: CartItem }) => <MenuItemCard item={item} isCartItem/>,
+    ({ item, index }: { item: CartItem; index: number }) => (
+      <MenuItemCard item={item} isCartItem index={index} />
+    ),
     [],
   );
 
   const onClearCart = () => {
-      Alert.alert('Clear Cart', 'Are you sure you want to clear all items?', [
-        {
-          text: 'Cancel',
-          style: 'cancel',
-        },
-        {
-          text: 'Yes',
-          onPress: () => dispatch(clearCart()),
-        },
-      ]);
+    Alert.alert('Clear Cart', 'Are you sure you want to clear all items?', [
+      {
+        text: 'Cancel',
+        style: 'cancel',
+      },
+      {
+        text: 'Yes',
+        onPress: () => dispatch(clearCart()),
+      },
+    ]);
   };
 
   const onCheckout = () => {
-      Alert.alert('Order placed successfully!', 'Thank you for your order.', [
-        {
-          text: 'OK',
-          onPress: () => {
-            dispatch(clearCart());
-            navigation.goBack();
-          },
+    Alert.alert('Order placed successfully!', 'Thank you for your order.', [
+      {
+        text: 'OK',
+        onPress: () => {
+          dispatch(clearCart());
+          navigation.goBack();
         },
-      ]);
+      },
+    ]);
   };
 
   return (
@@ -71,6 +70,7 @@ const CartScreen = () => {
       style={{ flex: 1, backgroundColor: '#FF660001' }}
     >
       <TouchableOpacity
+        testID="home_back_button"
         style={styles.backButton}
         onPress={() => navigation.goBack()}
       >

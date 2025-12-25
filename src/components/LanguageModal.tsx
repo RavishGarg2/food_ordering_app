@@ -24,7 +24,7 @@ const LanguageModal = ({ visible, selectedLang, onClose, onSelect }: Props) => {
       onRequestClose={onClose}
     >
       {/* Backdrop */}
-      <Pressable style={styles.backdrop} onPress={onClose} />
+      <Pressable testID="modal_backdrop" style={styles.backdrop} onPress={onClose} />
 
       {/* Modal Content */}
       <View style={styles.modalContainer}>
@@ -33,6 +33,7 @@ const LanguageModal = ({ visible, selectedLang, onClose, onSelect }: Props) => {
         {['en', 'ar'].map((lang) => (
           <TouchableOpacity
             key={lang}
+            testID={`${lang}_language_option`}
             style={[
               styles.option,
               selectedLang === lang && styles.activeOption,
@@ -45,7 +46,7 @@ const LanguageModal = ({ visible, selectedLang, onClose, onSelect }: Props) => {
           </TouchableOpacity>
         ))}
 
-        <TouchableOpacity style={styles.closeBtn} onPress={onClose}>
+        <TouchableOpacity testID="close_modal_button" style={styles.closeBtn} onPress={onClose}>
           <Text style={styles.closeText}>Close</Text>
         </TouchableOpacity>
       </View>
